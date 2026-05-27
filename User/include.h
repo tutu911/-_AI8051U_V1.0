@@ -5,7 +5,7 @@
 
 #include "config.h"
 #include "AI8051U_Delay.h"
-#include "AI8051U_clock.h"
+#include "AI8051U_Clock.h"
 #include "AI8051U_Switch.h"
 #include "AI8051U_GPIO.h"
 #include "AI8051U_WDT.h"
