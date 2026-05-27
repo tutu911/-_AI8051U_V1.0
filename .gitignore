@@ -1,0 +1,17 @@
+# Keil MDK build outputs
+MDK_Project/OBJ_Out/
+
+# Editor backup files
+*.uvgui.*
+*.bak
+*.orig
+*.swp
+*~
+
+# JLink / debugger logs
+*.jlink
+JLinkLog.txt
+
+# OS files
+.DS_Store
+Thumbs.db
